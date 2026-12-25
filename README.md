@@ -6,14 +6,18 @@ The personal site of Cam Hazzard, DUNKMAN World Champion. Plain static HTML, one
 **Pushing to `main` publishes the site.** GitHub rebuilds it in about a minute. Every change is a
 commit, so any change can be undone with `git revert`.
 
-Imported on 2026-12-01 from the Local Service Spotlight static snapshot (their `main` at 40d3868,
-live on 2026-11-30).
+## These pages are generated
+
+Since the redesign of December 25, 2026, the HTML, CSS, sitemap and feed here are written by a small
+generator that Cam keeps outside this repo. Editing a page by hand here works, and is lost the next
+time the site is built. Change the source and build again.
+
+- `assets/` holds the styles, the one script, the font (Archivo, SIL Open Font License) and the photos.
+- `wp-content/uploads/` holds the older photos at their original addresses. Other sites link to them, so keep them.
+- `CNAME` and `.nojekyll` belong to GitHub Pages. Never delete them.
 
 ## Rules for every change
 
-- Keep follower counts consistent everywhere they appear: the home page counter (the visible text
-  and its `data-to` value), the Work With Cam tile, the Links page total and breakdown, and the
-  Connect page cards and headline.
 - X profile: https://x.com/hazzardousdunks
 - Leave dated blog posts as they were written. Their numbers were true at the time.
 - No passwords, API keys or private contact info in this repo. It is public.
